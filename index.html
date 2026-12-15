@@ -11,15 +11,15 @@
   <form id="form">
     <div class="form-control">
       <label for="name" id="label-name">Name</label>
-      <input type="text" id="name" placeholder="Enter your name">
+      <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required maxlength="80">
     </div>
     <div class="form-control">
       <label for="email" id="label-email">Email</label>
-      <input type="text" id="email" placeholder="Enter your email">
+      <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
     </div>
     <div class="form-control">
       <label for="age" id="label-age">Age</label>
-      <input type="text" id="age" placeholder="Enter your age">
+      <input type="number" id="age" name="age" placeholder="Enter your age" min="1" max="120" step="1" required>
     </div>
     <div class="form-control">
       <label for="role" id="label-role">Which option best describes you?</label>
@@ -31,15 +31,15 @@
             </select>
     </div>
     <div class="form-control">
-            <label>Would you recommend GeeksforGeeks to a friend?</label>
+            <p id="recommend-label">Would you recommend GeeksforGeeks to a friend?</p>
             <label for="recommed-1">
-                <input type="radio" id="recommed-1" name="recommed">Yes
+                <input type="radio" id="recommed-1" name="recommend" value="yes" required>Yes
             </label>
             <label for="recommed-2">
-                <input type="radio" id="recommed-2" name="recommed">No
+                <input type="radio" id="recommed-2" name="recommend" value="no">No
             </label>
             <label for="recommed-3">
-                <input type="radio" id="recommed-3" name="recommed">Maybe
+                <input type="radio" id="recommed-3" name="recommend" value="maybe">Maybe
             </label>
         </div>
         <div class="form-control">
@@ -47,39 +47,39 @@
                 <small>(Check all that apply)</small>
             </label>
             <label for="inp-1">
-                <input type="checkbox" name="inp">C
+                <input type="checkbox" id="inp-1" name="skills" value="C">C
             </label>
             <label for="inp-2">
-                <input type="checkbox" name="inp">C++
+                <input type="checkbox" id="inp-2" name="skills" value="C++">C++
             </label>
             <label for="inp-3">
-                <input type="checkbox" name="inp">C#
+                <input type="checkbox" id="inp-3" name="skills" value="C#">C#
             </label>
             <label for="inp-4">
-                <input type="checkbox" name="inp">Java
+                <input type="checkbox" id="inp-4" name="skills" value="Java">Java
             </label>
             <label for="inp-5">
-                <input type="checkbox" name="inp">Python
+                <input type="checkbox" id="inp-5" name="skills" value="Python">Python
             </label>
             <label for="inp-6">
-                <input type="checkbox" name="inp">JavaScript
+                <input type="checkbox" id="inp-6" name="skills" value="JavaScript">JavaScript
             </label>
             <label for="inp-7">
-                <input type="checkbox" name="inp">React
+                <input type="checkbox" id="inp-7" name="skills" value="React">React
             </label>
             <label for="inp-8">
-                <input type="checkbox" name="inp">Angular
+                <input type="checkbox" id="inp-8" name="skills" value="Angular">Angular
             </label>
             <label for="inp-9">
-                <input type="checkbox" name="inp">Django
+                <input type="checkbox" id="inp-9" name="skills" value="Django">Django
             </label>
             <label for="inp-10">
-                <input type="checkbox" name="inp">Spring
+                <input type="checkbox" id="inp-10" name="skills" value="Spring">Spring
             </label>
         </div>
         <div class="form-control">
             <label for="comment">Any comments or suggestions</label>
-            <textarea name="comment" id="comment" placeholder="Enter your comment here"></textarea>
+            <textarea name="comment" id="comment" placeholder="Enter your comment here" maxlength="1000"></textarea>
         </div>
         <!-- Submit Button -->
         <button type="submit" value="submit">Submit</button>
